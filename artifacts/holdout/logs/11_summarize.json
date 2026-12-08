@@ -1,0 +1,25 @@
+{
+  "elapsed_seconds": 2.0658814310008893,
+  "opens": {
+    "read": [
+      "config.json",
+      "public/design.json",
+      "results/market_scores.csv"
+    ],
+    "write": [
+      "results/paired_differences.csv",
+      "results/paired_pauc.csv",
+      "results/rates.csv",
+      "results/worst.csv"
+    ]
+  },
+  "peak_rss_kib": 57844,
+  "result": {
+    "arms": 12,
+    "contrast_rows": 1305,
+    "overall_pauc_contrasts": 29,
+    "path_bootstrap_replicates": 2000,
+    "rate_rows": 540
+  },
+  "stage": "summarize"
+}

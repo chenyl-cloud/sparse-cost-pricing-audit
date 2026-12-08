@@ -1,0 +1,25 @@
+{
+  "calibration_scores_reconstructed": 2000,
+  "calibration_truth_projection": "mechanism, speed, shock only; no calibration oracle",
+  "fit_price_only_oracle_markets": 144,
+  "fit_windows": 92928,
+  "frozen_ablation_thresholds": 11,
+  "frozen_main_thresholds": 10,
+  "full_cost_scope": "fit only; oracle rates at fixed independent random/B10 cutoff",
+  "holdout_materialized": false,
+  "max_absolute_score_error": 2.6645352591003757e-15,
+  "populations": {
+    "calibration": {
+      "accounts": 2000,
+      "charged_periods": 15000,
+      "markets": 200,
+      "paths": 200
+    },
+    "fit": {
+      "accounts": 1440,
+      "charged_periods": 10800,
+      "markets": 144,
+      "paths": 48
+    }
+  }
+}

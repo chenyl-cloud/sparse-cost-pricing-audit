@@ -1,0 +1,64 @@
+{
+  "elapsed_seconds": 0.6340301079999335,
+  "opens": {
+    "read": [
+      "frozen/price_rule.json",
+      "public/calibration.jsonl.gz",
+      "public/design.json",
+      "public/fit.jsonl.gz"
+    ],
+    "write": [
+      "plans/calibration.jsonl.gz",
+      "plans/fit.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 18636,
+  "result": {
+    "calibration": {
+      "markets_without_events": [],
+      "selected_periods_by_source": {
+        "highest/B10/highest": 2000,
+        "highest/B5/highest": 1000,
+        "mix_half/B10/fallback": 5,
+        "mix_half/B10/recovery": 995,
+        "mix_half/B10/reserved": 1000,
+        "mix_half/B5/recovery": 400,
+        "mix_half/B5/reserved": 600,
+        "mix_one/B10/fallback": 46,
+        "mix_one/B10/recovery": 1754,
+        "mix_one/B10/reserved": 200,
+        "mix_one/B5/fallback": 1,
+        "mix_one/B5/recovery": 799,
+        "mix_one/B5/reserved": 200,
+        "random/B10/random": 2000,
+        "random/B5/random": 1000,
+        "recovery/B10/fallback": 69,
+        "recovery/B10/recovery": 1931,
+        "recovery/B5/fallback": 5,
+        "recovery/B5/recovery": 995
+      }
+    },
+    "fit": {
+      "markets_without_events": [],
+      "selected_periods_by_source": {
+        "highest/B10/highest": 1440,
+        "highest/B5/highest": 720,
+        "mix_half/B10/recovery": 720,
+        "mix_half/B10/reserved": 720,
+        "mix_half/B5/recovery": 288,
+        "mix_half/B5/reserved": 432,
+        "mix_one/B10/fallback": 36,
+        "mix_one/B10/recovery": 1260,
+        "mix_one/B10/reserved": 144,
+        "mix_one/B5/recovery": 576,
+        "mix_one/B5/reserved": 144,
+        "random/B10/random": 1440,
+        "random/B5/random": 720,
+        "recovery/B10/fallback": 52,
+        "recovery/B10/recovery": 1388,
+        "recovery/B5/recovery": 720
+      }
+    }
+  },
+  "stage": "select"
+}

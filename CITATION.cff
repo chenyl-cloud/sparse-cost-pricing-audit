@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software and the version of the results you used."
+type: software
+title: "Sparse-Cost Pricing Audit"
+authors:
+  - name: "Sparse-Cost Pricing Audit project contributors"
+version: "1.0.1"
+date-released: "2026-12-08"
+repository-code: "https://github.com/chenyl-cloud/sparse-cost-pricing-audit"
+url: "https://github.com/chenyl-cloud/sparse-cost-pricing-audit/releases/tag/v1.0.1"
+license: MIT
+abstract: "Simulated evaluation of budget-constrained input-cost audits on paired two-seller pricing markets."
+keywords:
+  - algorithmic pricing
+  - synthetic markets
+  - cost verification
+  - paired evaluation
+contact:
+  - name: "chenyl-cloud"
+    website: "https://github.com/chenyl-cloud"

@@ -1,0 +1,36 @@
+{
+  "elapsed_seconds": 0.042400192999593855,
+  "opens": {
+    "read": [
+      "audit/fit.jsonl.gz",
+      "fit/members.json",
+      "plans/fit.jsonl.gz",
+      "public/design.json",
+      "public/fit.jsonl.gz"
+    ],
+    "write": [
+      "fit/reference_rows.csv",
+      "frozen/score_rule.json"
+    ]
+  },
+  "peak_rss_kib": 17840,
+  "result": {
+    "benchmark": "unique interior static Nash at declared demand, shift=0; fit one common intercept correction",
+    "competitive_fit_markets": 48,
+    "cost_evidence": "mean max(0, posted - analytic_reference - offset) across the 2B seller quotes",
+    "cost_mean": 0.42820975649894333,
+    "cost_sd": 0.380613944461398,
+    "negative_fit_markets": 96,
+    "negative_fit_paths": 48,
+    "offset": -0.04282621843434352,
+    "offset_revealed_periods": 480,
+    "price_evidence": "sum of accepted price rebounds in price units divided by horizon",
+    "price_mean": 0.011345865625,
+    "price_sd": 0.007684565120809623,
+    "reference_draw": "uniform random B=10, no extra cost queries",
+    "scale": "sample SD, ddof=1; same for all methods and budgets",
+    "score": "min(price_z, cost_z)",
+    "ties": "score > cutoff"
+  },
+  "stage": "fit_score"
+}

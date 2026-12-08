@@ -1,0 +1,35 @@
+{
+  "bootstrap": {
+    "alpha": 0.05,
+    "interval": "percentile, linear interpolation; descriptive pointwise intervals; all-zero observations have degenerate bootstrap intervals",
+    "replicates": 2000,
+    "seed": 509218,
+    "unit": "path_id, resample within each shock/speed cell; all paired policies, arms and budgets kept together"
+  },
+  "comparisons": "within B vs random and highest, each main arm vs price-only, and B10 minus B5; paired path bootstrap; no claim of equal FPR from shared calibration target",
+  "examples": "Within each shock/speed cell choose minimum two-seller RMSE in onset-1..onset+12 relative price changes, among same path/leader/onset, positive rival sanction then restoration at recovery vs negative prebooked partner discount around trough; deterministic tie by path/onset.",
+  "full_cost_reference": "min(price_z, all-period cost_z), fixed random/B10 decision boundary from frozen development calibration; diagnostic outside budget ranking",
+  "mechanisms": [
+    "pass_through",
+    "high_nonreactive",
+    "punitive"
+  ],
+  "namespace": "G2",
+  "paths_per_cell": 100,
+  "pauc_max_fpr": 0.1,
+  "pauc_normalization": "trapezoid on empirical ROC with tied-score blocks, linear interpolation at 0.10; normalized area = raw integral / 0.10",
+  "periods": 1000,
+  "precision_design": "100 independent paths per shock/speed cell: pilot rate 10% gives approx. 5.9 percentage points normal 95% half-width per negative mechanism; fixed before holdout",
+  "seed": 2026120805,
+  "shocks": [
+    "pulse",
+    "plateau",
+    "staggered"
+  ],
+  "speeds": [
+    "fast",
+    "gradual"
+  ],
+  "staggered_lag_periods": 4,
+  "staggered_source": "plateau episodes; seller 2 alone receives each shared episode 4 periods later; other common innovations remain synchronous"
+}

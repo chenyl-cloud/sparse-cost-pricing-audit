@@ -1,0 +1,22 @@
+{
+  "elapsed_seconds": 0.006191074999151169,
+  "opens": {
+    "read": [
+      "design/development_example.json",
+      "fixtures/commitments.json",
+      "fixtures/public.json",
+      "frozen/price_rule.json",
+      "public/design.json"
+    ],
+    "write": [
+      "checks/counterfactual.json"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "events": 24,
+    "flat_accounts": 6,
+    "pair_accounts": 10
+  },
+  "stage": "counterfactual"
+}

@@ -1,0 +1,17 @@
+{
+  "completed_utc": "2026-12-08T06:11:19.717559+00:00",
+  "elapsed_seconds": 2.394246992999797,
+  "platform": "Linux x86-64 (Ubuntu 22.04)",
+  "python": "3.10.12",
+  "stage_order": [
+    "generate",
+    "fit_price_rule",
+    "select",
+    "seal_selections",
+    "reveal_selected",
+    "fit_score",
+    "calibrate"
+  ],
+  "started_utc": "2026-12-08T06:11:17.326137+00:00",
+  "worker_peak_rss_kib": 20540
+}

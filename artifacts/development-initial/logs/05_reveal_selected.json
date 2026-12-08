@@ -1,0 +1,48 @@
+{
+  "elapsed_seconds": 0.12730765500054986,
+  "opens": {
+    "read": [
+      "frozen/selection_seal.json",
+      "plans/calibration.jsonl.gz",
+      "plans/fit.jsonl.gz",
+      "public/design.json",
+      "scorer/calibration.jsonl.gz",
+      "scorer/fit.jsonl.gz"
+    ],
+    "write": [
+      "audit/calibration.jsonl.gz",
+      "audit/fit.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 17840,
+  "result": {
+    "accounts": 3440,
+    "charged_periods": {
+      "calibration": {
+        "highest/B10": 2000,
+        "highest/B5": 1000,
+        "mix_half/B10": 2000,
+        "mix_half/B5": 1000,
+        "mix_one/B10": 2000,
+        "mix_one/B5": 1000,
+        "random/B10": 2000,
+        "random/B5": 1000,
+        "recovery/B10": 2000,
+        "recovery/B5": 1000
+      },
+      "fit": {
+        "highest/B10": 1440,
+        "highest/B5": 720,
+        "mix_half/B10": 1440,
+        "mix_half/B5": 720,
+        "mix_one/B10": 1440,
+        "mix_one/B5": 720,
+        "random/B10": 1440,
+        "random/B5": 720,
+        "recovery/B10": 1440,
+        "recovery/B5": 720
+      }
+    }
+  },
+  "stage": "reveal_selected"
+}

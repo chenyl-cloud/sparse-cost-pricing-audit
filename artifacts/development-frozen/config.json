@@ -1,0 +1,119 @@
+{
+  "demand": {
+    "cross_slope": 0.35,
+    "intercept": 8,
+    "own_slope": 1
+  },
+  "development": {
+    "calibration_blocks": 200,
+    "calibration_namespace": "G1-002-new-calibration",
+    "environment_seed": 53812027,
+    "fit_blocks": 48,
+    "fit_shocks": [
+      "pulse",
+      "plateau"
+    ],
+    "negatives": [
+      "pass_through",
+      "high_nonreactive"
+    ],
+    "partition": "fit/calibration disjoint path + policy instances; 3 paired policies per fit block, 1 negative market per calibration block",
+    "positive": "punitive",
+    "speeds": [
+      "fast",
+      "gradual"
+    ]
+  },
+  "model": "linear-duopoly-promotion-calendar-v2",
+  "periods": 1000,
+  "scoring": {
+    "comparison": "score > threshold; all ties at the threshold are negative",
+    "diagnostic_partial_auc_interval": [
+      0,
+      0.1
+    ],
+    "primary": "minimum of standardized bilateral price-response strength per public undercut opportunity and mean positive paid price excess",
+    "reference_sample": "random B=10; one draw per fit competitive market",
+    "scale_sample": "random B=10; one draw per fit negative market",
+    "target_fpr": {
+      "denominator": 20,
+      "numerator": 1
+    }
+  },
+  "selection": {
+    "budgets": [
+      5,
+      10
+    ],
+    "fit_negative_quantile": 0.88,
+    "follow_horizon": 5,
+    "leader_recovery_fraction": 0.45,
+    "lookahead": 12,
+    "lookback": 20,
+    "methods": [
+      "random",
+      "highest",
+      "recovery",
+      "mix_one",
+      "mix_half"
+    ],
+    "minimum_onset_spacing": 13,
+    "minimum_tick_move_fraction": 0.3,
+    "mix_half": "ceil(B/2) reserved for random",
+    "persistence_correction": "subtract fitted negative-panel slope times centered lag-one persistence of 10%-winsorized midquote increments",
+    "return_fraction": 0.65,
+    "rival_drop_fraction": 0.25,
+    "rival_recovery_fraction": 0.75,
+    "seed": 21407
+  },
+  "simul": {
+    "campaign_depth_ratio": [
+      0.7,
+      1.15
+    ],
+    "campaign_lag": [
+      1,
+      2
+    ],
+    "campaign_participation": [
+      0.02,
+      0.92
+    ],
+    "cooldown": 6,
+    "fast_adjustment": [
+      0.8,
+      0.96
+    ],
+    "gap_trigger": [
+      0.3,
+      0.53
+    ],
+    "gradual_adjustment": [
+      0.32,
+      0.5
+    ],
+    "markup": [
+      0.45,
+      1.1
+    ],
+    "monitor_probability": [
+      0.3,
+      0.75
+    ],
+    "plateau_duration": [
+      60,
+      105
+    ],
+    "pulse_duration": [
+      5,
+      15
+    ],
+    "response_periods": [
+      2,
+      4
+    ],
+    "restoration_markup_ratio": 0.8,
+    "restoration_periods": 6
+  },
+  "ticks_per_unit": 10000
+}

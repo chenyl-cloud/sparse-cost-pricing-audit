@@ -1,0 +1,23 @@
+{
+  "elapsed_seconds": 0.7433883800003969,
+  "opens": {
+    "read": [
+      "audit/holdout.jsonl.gz",
+      "frozen/ablation_thresholds.csv",
+      "frozen/score_rule.json",
+      "frozen/thresholds.csv",
+      "locks/selection.json",
+      "plans/holdout.jsonl.gz",
+      "public/design.json",
+      "public/holdout.jsonl.gz"
+    ],
+    "write": [
+      "blind/budget_scores.csv"
+    ]
+  },
+  "peak_rss_kib": 33100,
+  "result": {
+    "blind_accounts": 18000
+  },
+  "stage": "blind_scores"
+}

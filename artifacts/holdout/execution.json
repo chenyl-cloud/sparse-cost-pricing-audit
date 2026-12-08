@@ -1,0 +1,22 @@
+{
+  "completed_utc": "2026-12-08T08:49:39.374785+00:00",
+  "elapsed_seconds": 21.018200847000116,
+  "platform": "Linux x86-64 (Ubuntu 22.04)",
+  "python": "3.10.12",
+  "stage_order": [
+    "fixtures",
+    "counterfactual",
+    "generate",
+    "select",
+    "price_only",
+    "seal_points",
+    "reveal",
+    "blind_scores",
+    "seal_decisions",
+    "evaluate",
+    "summarize",
+    "examples"
+  ],
+  "started_utc": "2026-12-08T08:49:18.468883+00:00",
+  "worker_peak_rss_kib": 79384
+}

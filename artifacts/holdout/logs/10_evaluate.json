@@ -1,0 +1,32 @@
+{
+  "elapsed_seconds": 4.510219518999293,
+  "opens": {
+    "read": [
+      "audit/holdout.jsonl.gz",
+      "blind/budget_scores.csv",
+      "blind/price_only.csv",
+      "frozen/ablation_thresholds.csv",
+      "frozen/score_rule.json",
+      "frozen/thresholds.csv",
+      "locks/decisions.json",
+      "locks/selection.json",
+      "plans/holdout.jsonl.gz",
+      "private/costs.jsonl.gz",
+      "private/labels.jsonl.gz",
+      "public/design.json",
+      "public/holdout.jsonl.gz"
+    ],
+    "write": [
+      "results/market_scores.csv",
+      "results/market_timing.csv"
+    ]
+  },
+  "peak_rss_kib": 79384,
+  "result": {
+    "accounts": 18000,
+    "checked_withdrawals": 135000,
+    "max_abs_independent_score_difference": 3.552713678800501e-15,
+    "scored_rows": 21600
+  },
+  "stage": "evaluate"
+}

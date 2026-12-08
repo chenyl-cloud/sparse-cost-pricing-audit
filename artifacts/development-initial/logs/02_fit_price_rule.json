@@ -1,0 +1,20 @@
+{
+  "elapsed_seconds": 0.1051014419999774,
+  "opens": {
+    "read": [
+      "fit/members.json",
+      "public/design.json",
+      "public/fit.jsonl.gz"
+    ],
+    "write": [
+      "frozen/price_rule.json"
+    ]
+  },
+  "peak_rss_kib": 20540,
+  "result": {
+    "eligible_fit_windows": 93600,
+    "fit_negative_markets": 96,
+    "gap_threshold_ticks": 8137.0
+  },
+  "stage": "fit_price_rule"
+}

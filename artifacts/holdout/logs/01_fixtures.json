@@ -1,0 +1,22 @@
+{
+  "elapsed_seconds": 0.00753557400093996,
+  "opens": {
+    "read": [
+      "fixtures/competitive_costs.json",
+      "fixtures/responsive_costs.json",
+      "public/design.json"
+    ],
+    "write": [
+      "fixtures/commitments.json",
+      "fixtures/competitive_costs.json",
+      "fixtures/public.json",
+      "fixtures/responsive_costs.json"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "identical_price_periods": 1000,
+    "two_distinct_cost_vaults": true
+  },
+  "stage": "fixtures"
+}

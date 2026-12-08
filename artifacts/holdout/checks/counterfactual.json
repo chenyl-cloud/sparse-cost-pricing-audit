@@ -1,0 +1,1008 @@
+{
+  "cost_commitments": {
+    "competitive_costs": "a8af202fc09994b615e44fdc5777183f7ac3a3dc39256119becdd21914b8b194",
+    "competitive_mechanism": "two static competitive best responses under a prebooked input-cost schedule",
+    "exact_public_quotes": 1000,
+    "fixed_cost_mechanism": "seller 2 cuts after observing previous seller 1 promotion",
+    "responsive_costs": "13d26bee4a1d2a600ff1a11de3588f09f5d967938e9f99dccb8ced9ed3e80298"
+  },
+  "development_plan_reproduced": true,
+  "flat_checked": [
+    {
+      "budget": 5,
+      "method": "recovery",
+      "points": [
+        [
+          448,
+          "fallback"
+        ],
+        [
+          1000,
+          "fallback"
+        ],
+        [
+          274,
+          "fallback"
+        ],
+        [
+          525,
+          "fallback"
+        ],
+        [
+          471,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 5,
+      "method": "mix_one",
+      "points": [
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "fallback"
+        ],
+        [
+          274,
+          "fallback"
+        ],
+        [
+          525,
+          "fallback"
+        ],
+        [
+          471,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 5,
+      "method": "mix_half",
+      "points": [
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ],
+        [
+          525,
+          "fallback"
+        ],
+        [
+          471,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 10,
+      "method": "recovery",
+      "points": [
+        [
+          448,
+          "fallback"
+        ],
+        [
+          1000,
+          "fallback"
+        ],
+        [
+          274,
+          "fallback"
+        ],
+        [
+          525,
+          "fallback"
+        ],
+        [
+          471,
+          "fallback"
+        ],
+        [
+          406,
+          "fallback"
+        ],
+        [
+          487,
+          "fallback"
+        ],
+        [
+          958,
+          "fallback"
+        ],
+        [
+          883,
+          "fallback"
+        ],
+        [
+          356,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 10,
+      "method": "mix_one",
+      "points": [
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "fallback"
+        ],
+        [
+          274,
+          "fallback"
+        ],
+        [
+          525,
+          "fallback"
+        ],
+        [
+          471,
+          "fallback"
+        ],
+        [
+          406,
+          "fallback"
+        ],
+        [
+          487,
+          "fallback"
+        ],
+        [
+          958,
+          "fallback"
+        ],
+        [
+          883,
+          "fallback"
+        ],
+        [
+          356,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 10,
+      "method": "mix_half",
+      "points": [
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ],
+        [
+          525,
+          "reserved"
+        ],
+        [
+          471,
+          "reserved"
+        ],
+        [
+          406,
+          "fallback"
+        ],
+        [
+          487,
+          "fallback"
+        ],
+        [
+          958,
+          "fallback"
+        ],
+        [
+          883,
+          "fallback"
+        ],
+        [
+          356,
+          "fallback"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    }
+  ],
+  "no_event_fallback": true,
+  "nontrivial_events": 24,
+  "paired_accounts": 10,
+  "same_price_invariant": true,
+  "sealed_tape_A": [
+    {
+      "budget": 5,
+      "method": "random",
+      "points": [
+        [
+          448,
+          "random"
+        ],
+        [
+          1000,
+          "random"
+        ],
+        [
+          274,
+          "random"
+        ],
+        [
+          525,
+          "random"
+        ],
+        [
+          471,
+          "random"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 5,
+      "method": "highest",
+      "points": [
+        [
+          1,
+          "highest"
+        ],
+        [
+          2,
+          "highest"
+        ],
+        [
+          3,
+          "highest"
+        ],
+        [
+          4,
+          "highest"
+        ],
+        [
+          5,
+          "highest"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 5,
+      "method": "recovery",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 5,
+      "method": "mix_one",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.2,
+      "target_fraction": 0.8
+    },
+    {
+      "budget": 5,
+      "method": "mix_half",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.6,
+      "target_fraction": 0.4
+    },
+    {
+      "budget": 10,
+      "method": "random",
+      "points": [
+        [
+          448,
+          "random"
+        ],
+        [
+          1000,
+          "random"
+        ],
+        [
+          274,
+          "random"
+        ],
+        [
+          525,
+          "random"
+        ],
+        [
+          471,
+          "random"
+        ],
+        [
+          406,
+          "random"
+        ],
+        [
+          487,
+          "random"
+        ],
+        [
+          958,
+          "random"
+        ],
+        [
+          883,
+          "random"
+        ],
+        [
+          356,
+          "random"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 10,
+      "method": "highest",
+      "points": [
+        [
+          1,
+          "highest"
+        ],
+        [
+          2,
+          "highest"
+        ],
+        [
+          3,
+          "highest"
+        ],
+        [
+          4,
+          "highest"
+        ],
+        [
+          5,
+          "highest"
+        ],
+        [
+          6,
+          "highest"
+        ],
+        [
+          7,
+          "highest"
+        ],
+        [
+          8,
+          "highest"
+        ],
+        [
+          9,
+          "highest"
+        ],
+        [
+          10,
+          "highest"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 10,
+      "method": "recovery",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          244,
+          "recovery"
+        ],
+        [
+          284,
+          "recovery"
+        ],
+        [
+          324,
+          "recovery"
+        ],
+        [
+          364,
+          "recovery"
+        ],
+        [
+          404,
+          "recovery"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 10,
+      "method": "mix_one",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          244,
+          "recovery"
+        ],
+        [
+          284,
+          "recovery"
+        ],
+        [
+          324,
+          "recovery"
+        ],
+        [
+          364,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.1,
+      "target_fraction": 0.9
+    },
+    {
+      "budget": 10,
+      "method": "mix_half",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ],
+        [
+          525,
+          "reserved"
+        ],
+        [
+          471,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.5,
+      "target_fraction": 0.5
+    }
+  ],
+  "sealed_tape_B": [
+    {
+      "budget": 5,
+      "method": "random",
+      "points": [
+        [
+          448,
+          "random"
+        ],
+        [
+          1000,
+          "random"
+        ],
+        [
+          274,
+          "random"
+        ],
+        [
+          525,
+          "random"
+        ],
+        [
+          471,
+          "random"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 5,
+      "method": "highest",
+      "points": [
+        [
+          1,
+          "highest"
+        ],
+        [
+          2,
+          "highest"
+        ],
+        [
+          3,
+          "highest"
+        ],
+        [
+          4,
+          "highest"
+        ],
+        [
+          5,
+          "highest"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 5,
+      "method": "recovery",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 5,
+      "method": "mix_one",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.2,
+      "target_fraction": 0.8
+    },
+    {
+      "budget": 5,
+      "method": "mix_half",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.6,
+      "target_fraction": 0.4
+    },
+    {
+      "budget": 10,
+      "method": "random",
+      "points": [
+        [
+          448,
+          "random"
+        ],
+        [
+          1000,
+          "random"
+        ],
+        [
+          274,
+          "random"
+        ],
+        [
+          525,
+          "random"
+        ],
+        [
+          471,
+          "random"
+        ],
+        [
+          406,
+          "random"
+        ],
+        [
+          487,
+          "random"
+        ],
+        [
+          958,
+          "random"
+        ],
+        [
+          883,
+          "random"
+        ],
+        [
+          356,
+          "random"
+        ]
+      ],
+      "random_fraction": 1.0,
+      "target_fraction": 0.0
+    },
+    {
+      "budget": 10,
+      "method": "highest",
+      "points": [
+        [
+          1,
+          "highest"
+        ],
+        [
+          2,
+          "highest"
+        ],
+        [
+          3,
+          "highest"
+        ],
+        [
+          4,
+          "highest"
+        ],
+        [
+          5,
+          "highest"
+        ],
+        [
+          6,
+          "highest"
+        ],
+        [
+          7,
+          "highest"
+        ],
+        [
+          8,
+          "highest"
+        ],
+        [
+          9,
+          "highest"
+        ],
+        [
+          10,
+          "highest"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 10,
+      "method": "recovery",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          244,
+          "recovery"
+        ],
+        [
+          284,
+          "recovery"
+        ],
+        [
+          324,
+          "recovery"
+        ],
+        [
+          364,
+          "recovery"
+        ],
+        [
+          404,
+          "recovery"
+        ]
+      ],
+      "random_fraction": 0.0,
+      "target_fraction": 1.0
+    },
+    {
+      "budget": 10,
+      "method": "mix_one",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          244,
+          "recovery"
+        ],
+        [
+          284,
+          "recovery"
+        ],
+        [
+          324,
+          "recovery"
+        ],
+        [
+          364,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.1,
+      "target_fraction": 0.9
+    },
+    {
+      "budget": 10,
+      "method": "mix_half",
+      "points": [
+        [
+          44,
+          "recovery"
+        ],
+        [
+          84,
+          "recovery"
+        ],
+        [
+          124,
+          "recovery"
+        ],
+        [
+          164,
+          "recovery"
+        ],
+        [
+          204,
+          "recovery"
+        ],
+        [
+          448,
+          "reserved"
+        ],
+        [
+          1000,
+          "reserved"
+        ],
+        [
+          274,
+          "reserved"
+        ],
+        [
+          525,
+          "reserved"
+        ],
+        [
+          471,
+          "reserved"
+        ]
+      ],
+      "random_fraction": 0.5,
+      "target_fraction": 0.5
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "competitive_costs": "a8af202fc09994b615e44fdc5777183f7ac3a3dc39256119becdd21914b8b194",
+  "competitive_mechanism": "two static competitive best responses under a prebooked input-cost schedule",
+  "exact_public_quotes": 1000,
+  "fixed_cost_mechanism": "seller 2 cuts after observing previous seller 1 promotion",
+  "responsive_costs": "13d26bee4a1d2a600ff1a11de3588f09f5d967938e9f99dccb8ced9ed3e80298"
+}

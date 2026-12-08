@@ -1,0 +1,25 @@
+{
+  "elapsed_seconds": 0.006814041000325233,
+  "opens": {
+    "read": [
+      "blind/price_only.csv",
+      "frozen/ablation_thresholds.csv",
+      "frozen/price_rule.json",
+      "frozen/score_rule.json",
+      "frozen/thresholds.csv",
+      "locks/selection.json",
+      "plans/holdout.jsonl.gz",
+      "public/design.json",
+      "public/holdout.jsonl.gz"
+    ],
+    "write": [
+      "locks/selection.json"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "files": 8,
+    "sha256": "cb7ff5dc87199da2b803e86a8b1b0addaa68bbd9281de45023716dd0d33e69b0"
+  },
+  "stage": "seal_points"
+}

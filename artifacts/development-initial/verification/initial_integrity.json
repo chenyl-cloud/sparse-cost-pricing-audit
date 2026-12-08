@@ -1,0 +1,128 @@
+{
+  "calibration_scores_verified": 2000,
+  "events": {
+    "calibration": {
+      "events": 2676,
+      "max": 26,
+      "min": 0,
+      "zero_event_markets": 2
+    },
+    "fit": {
+      "events": 2003,
+      "max": 31,
+      "min": 0,
+      "zero_event_markets": 8
+    }
+  },
+  "fallback_slots_and_market_counts": {
+    "calibration": {
+      "highest/B10": {
+        "filled": 0,
+        "markets": 0
+      },
+      "highest/B5": {
+        "filled": 0,
+        "markets": 0
+      },
+      "mix_half/B10": {
+        "filled": 60,
+        "markets": 27
+      },
+      "mix_half/B5": {
+        "filled": 6,
+        "markets": 4
+      },
+      "mix_one/B10": {
+        "filled": 304,
+        "markets": 75
+      },
+      "mix_one/B5": {
+        "filled": 33,
+        "markets": 19
+      },
+      "random/B10": {
+        "filled": 0,
+        "markets": 0
+      },
+      "random/B5": {
+        "filled": 0,
+        "markets": 0
+      },
+      "recovery/B10": {
+        "filled": 383,
+        "markets": 79
+      },
+      "recovery/B5": {
+        "filled": 60,
+        "markets": 27
+      }
+    },
+    "fit": {
+      "highest/B10": {
+        "filled": 0,
+        "markets": 0
+      },
+      "highest/B5": {
+        "filled": 0,
+        "markets": 0
+      },
+      "mix_half/B10": {
+        "filled": 71,
+        "markets": 21
+      },
+      "mix_half/B5": {
+        "filled": 19,
+        "markets": 11
+      },
+      "mix_one/B10": {
+        "filled": 231,
+        "markets": 51
+      },
+      "mix_one/B5": {
+        "filled": 50,
+        "markets": 17
+      },
+      "random/B10": {
+        "filled": 0,
+        "markets": 0
+      },
+      "random/B5": {
+        "filled": 0,
+        "markets": 0
+      },
+      "recovery/B10": {
+        "filled": 288,
+        "markets": 57
+      },
+      "recovery/B5": {
+        "filled": 71,
+        "markets": 21
+      }
+    }
+  },
+  "fit_gap_windows_verified": 93600,
+  "max_abs_score_difference": 1.7763568394002505e-15,
+  "panels": {
+    "calibration": {
+      "charged_periods": 15000,
+      "independent_paths": 200,
+      "lists": 2000,
+      "markets": 200
+    },
+    "fit": {
+      "charged_periods": 10800,
+      "independent_paths": 48,
+      "lists": 1440,
+      "markets": 144
+    }
+  },
+  "scope": "Initial development integrity and score reconstruction",
+  "seal_entries_verified": 6,
+  "selection_reads": [
+    "frozen/price_rule.json",
+    "public/calibration.jsonl.gz",
+    "public/design.json",
+    "public/fit.jsonl.gz"
+  ],
+  "thresholds_verified": 10
+}

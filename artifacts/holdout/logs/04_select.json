@@ -1,0 +1,18 @@
+{
+  "elapsed_seconds": 3.2239882929989108,
+  "opens": {
+    "read": [
+      "frozen/price_rule.json",
+      "public/design.json",
+      "public/holdout.jsonl.gz"
+    ],
+    "write": [
+      "plans/holdout.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "public_markets": 1800
+  },
+  "stage": "select"
+}

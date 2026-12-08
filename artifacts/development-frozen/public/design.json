@@ -1,0 +1,49 @@
+{
+  "demand": {
+    "cross_slope": 0.35,
+    "intercept": 8,
+    "own_slope": 1
+  },
+  "periods": 1000,
+  "scoring": {
+    "comparison": "score > threshold; all ties at the threshold are negative",
+    "diagnostic_partial_auc_interval": [
+      0,
+      0.1
+    ],
+    "primary": "minimum of standardized bilateral price-response strength per public undercut opportunity and mean positive paid price excess",
+    "reference_sample": "random B=10; one draw per fit competitive market",
+    "scale_sample": "random B=10; one draw per fit negative market",
+    "target_fpr": {
+      "denominator": 20,
+      "numerator": 1
+    }
+  },
+  "selection": {
+    "budgets": [
+      5,
+      10
+    ],
+    "fit_negative_quantile": 0.88,
+    "follow_horizon": 5,
+    "leader_recovery_fraction": 0.45,
+    "lookahead": 12,
+    "lookback": 20,
+    "methods": [
+      "random",
+      "highest",
+      "recovery",
+      "mix_one",
+      "mix_half"
+    ],
+    "minimum_onset_spacing": 13,
+    "minimum_tick_move_fraction": 0.3,
+    "mix_half": "ceil(B/2) reserved for random",
+    "persistence_correction": "subtract fitted negative-panel slope times centered lag-one persistence of 10%-winsorized midquote increments",
+    "return_fraction": 0.65,
+    "rival_drop_fraction": 0.25,
+    "rival_recovery_fraction": 0.75,
+    "seed": 21407
+  },
+  "ticks_per_unit": 10000
+}

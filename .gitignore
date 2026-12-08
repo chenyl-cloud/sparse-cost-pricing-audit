@@ -1,0 +1,8 @@
+# Replay, local tooling, and Python caches
+/reproduction-output/
+/build/
+/.cache/
+/.cache-*/
+.venv/
+__pycache__/
+*.py[cod]

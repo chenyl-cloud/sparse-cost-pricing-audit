@@ -1,0 +1,32 @@
+{
+  "elapsed_seconds": 0.59036399300021,
+  "opens": {
+    "read": [
+      "locks/selection.json",
+      "plans/holdout.jsonl.gz",
+      "private/costs.jsonl.gz",
+      "public/design.json"
+    ],
+    "write": [
+      "audit/holdout.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 20820,
+  "result": {
+    "accounts": 18000,
+    "by_case": {
+      "highest/B10": 18000,
+      "highest/B5": 9000,
+      "mix_half/B10": 18000,
+      "mix_half/B5": 9000,
+      "mix_one/B10": 18000,
+      "mix_one/B5": 9000,
+      "random/B10": 18000,
+      "random/B5": 9000,
+      "recovery/B10": 18000,
+      "recovery/B5": 9000
+    },
+    "charged_periods": 135000
+  },
+  "stage": "reveal"
+}

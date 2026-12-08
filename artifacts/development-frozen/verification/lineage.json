@@ -1,0 +1,13 @@
+{
+  "all_precalibration_source_hashes_match": true,
+  "calibration_id_overlap_between_versions": {
+    "market_id": 0,
+    "path_id": 0,
+    "policy_id": 0
+  },
+  "parent_manifest_checks": [
+    "5/5",
+    "40/40"
+  ],
+  "same_fit_markets_costs_demand_and_primary_promotions": 144
+}

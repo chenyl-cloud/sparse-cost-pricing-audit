@@ -1,0 +1,81 @@
+{
+  "elapsed_seconds": 0.4532569570001215,
+  "opens": {
+    "read": [
+      "frozen/price_rule.json",
+      "public/calibration.jsonl.gz",
+      "public/design.json",
+      "public/fit.jsonl.gz"
+    ],
+    "write": [
+      "plans/calibration.jsonl.gz",
+      "plans/fit.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 17840,
+  "result": {
+    "calibration": {
+      "markets_without_events": [
+        "9c0263d122d3613bb3569f78",
+        "d7ab8ecf1c69494e8170e560"
+      ],
+      "selected_periods_by_source": {
+        "highest/B10/highest": 2000,
+        "highest/B5/highest": 1000,
+        "mix_half/B10/fallback": 60,
+        "mix_half/B10/recovery": 940,
+        "mix_half/B10/reserved": 1000,
+        "mix_half/B5/fallback": 6,
+        "mix_half/B5/recovery": 394,
+        "mix_half/B5/reserved": 600,
+        "mix_one/B10/fallback": 304,
+        "mix_one/B10/recovery": 1496,
+        "mix_one/B10/reserved": 200,
+        "mix_one/B5/fallback": 33,
+        "mix_one/B5/recovery": 767,
+        "mix_one/B5/reserved": 200,
+        "random/B10/random": 2000,
+        "random/B5/random": 1000,
+        "recovery/B10/fallback": 383,
+        "recovery/B10/recovery": 1617,
+        "recovery/B5/fallback": 60,
+        "recovery/B5/recovery": 940
+      }
+    },
+    "fit": {
+      "markets_without_events": [
+        "1c94f50b9ba4a6bcb185b15a",
+        "316fa5791abdb568b38adbe0",
+        "47ec9b752a5ee9cd6052ec73",
+        "5bcadf7584173086262f2560",
+        "8125840448bca72ec0ffb8ab",
+        "bdd2ed133e07299e892510ff",
+        "c0408d5400e7bda6a8709b3a",
+        "ce33eede7ba6d07697582d84"
+      ],
+      "selected_periods_by_source": {
+        "highest/B10/highest": 1440,
+        "highest/B5/highest": 720,
+        "mix_half/B10/fallback": 71,
+        "mix_half/B10/recovery": 649,
+        "mix_half/B10/reserved": 720,
+        "mix_half/B5/fallback": 19,
+        "mix_half/B5/recovery": 269,
+        "mix_half/B5/reserved": 432,
+        "mix_one/B10/fallback": 231,
+        "mix_one/B10/recovery": 1065,
+        "mix_one/B10/reserved": 144,
+        "mix_one/B5/fallback": 50,
+        "mix_one/B5/recovery": 526,
+        "mix_one/B5/reserved": 144,
+        "random/B10/random": 1440,
+        "random/B5/random": 720,
+        "recovery/B10/fallback": 288,
+        "recovery/B10/recovery": 1152,
+        "recovery/B5/fallback": 71,
+        "recovery/B5/recovery": 649
+      }
+    }
+  },
+  "stage": "select"
+}

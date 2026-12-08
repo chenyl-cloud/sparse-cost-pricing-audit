@@ -1,0 +1,39 @@
+{
+  "budgets": [
+    5,
+    10
+  ],
+  "dates": "1-based; both onset and selected recovery have full lookback/lookahead",
+  "eligible_fit_windows": 92928,
+  "event_order": "descending minimum of the two public recoveries, earlier recovery, earlier onset",
+  "fit_negative_markets": 96,
+  "fit_negative_quantile": 0.88,
+  "follow_horizon": 5,
+  "gap_multiple": 2.719227173574322,
+  "leader_recovery_fraction": 0.45,
+  "lookahead": 12,
+  "lookback": 20,
+  "methods": [
+    "random",
+    "highest",
+    "recovery",
+    "mix_one",
+    "mix_half"
+  ],
+  "minimum_onset_spacing": 13,
+  "minimum_tick_move_fraction": 0.3,
+  "mix_half": "ceil(B/2) reserved for random",
+  "persistence_correction": "subtract fitted negative-panel slope times centered lag-one persistence of 10%-winsorized midquote increments",
+  "persistence_max": 0.36715285773204837,
+  "persistence_mean": 0.12580808494266715,
+  "persistence_min": -0.1464773660272918,
+  "persistence_slope": -0.3122687445328492,
+  "public_signal": "sum of bounded bilateral cycle strengths / all eligible undercut opportunities",
+  "rank": 81777,
+  "return_fraction": 0.65,
+  "rival_drop_fraction": 0.25,
+  "rival_recovery_fraction": 0.75,
+  "scale": "median absolute departure from trailing gap median; floor one tick",
+  "seed": 21407,
+  "speed_adjustment": "OLS on fit-negative public quotes; clip proxy to fitting range"
+}

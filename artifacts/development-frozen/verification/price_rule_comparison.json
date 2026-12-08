@@ -1,0 +1,98 @@
+[
+  {
+    "auc": 0.4826388888888889,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 48,
+    "positive_n": 48,
+    "price_rule": "initial",
+    "speed": "all"
+  },
+  {
+    "auc": 0.6145833333333334,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "initial",
+    "speed": "fast"
+  },
+  {
+    "auc": 0.2690972222222222,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "initial",
+    "speed": "gradual"
+  },
+  {
+    "auc": 1.0,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 48,
+    "positive_n": 48,
+    "price_rule": "frozen",
+    "speed": "all"
+  },
+  {
+    "auc": 1.0,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "frozen",
+    "speed": "fast"
+  },
+  {
+    "auc": 1.0,
+    "fit_panel": "development-initial",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "frozen",
+    "speed": "gradual"
+  },
+  {
+    "auc": 0.6861979166666666,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 48,
+    "positive_n": 48,
+    "price_rule": "initial",
+    "speed": "all"
+  },
+  {
+    "auc": 0.9548611111111112,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "initial",
+    "speed": "fast"
+  },
+  {
+    "auc": 0.6701388888888888,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "initial",
+    "speed": "gradual"
+  },
+  {
+    "auc": 0.9587673611111112,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 48,
+    "positive_n": 48,
+    "price_rule": "frozen",
+    "speed": "all"
+  },
+  {
+    "auc": 0.9392361111111112,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "frozen",
+    "speed": "fast"
+  },
+  {
+    "auc": 0.9704861111111112,
+    "fit_panel": "development-frozen",
+    "high_nonreactive_n": 24,
+    "positive_n": 24,
+    "price_rule": "frozen",
+    "speed": "gradual"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "elapsed_seconds": 0.002083535000565462,
+  "opens": {
+    "read": [
+      "frozen/price_rule.json",
+      "plans/calibration.jsonl.gz",
+      "plans/fit.jsonl.gz",
+      "public/calibration.jsonl.gz",
+      "public/design.json",
+      "public/fit.jsonl.gz"
+    ],
+    "write": [
+      "frozen/selection_seal.json"
+    ]
+  },
+  "peak_rss_kib": 18636,
+  "result": {
+    "scope": "Development cost selections were sealed before the first cost query.",
+    "sha256": {
+      "frozen/price_rule.json": "520cc3e1865a67c3149374033038a4521cc300d7901098931cc499f35fc423c2",
+      "plans/calibration.jsonl.gz": "debf2ea2e03d995aad4d1ac0d8fa71c88d0427c3a89ad82b62ad10636d8c5535",
+      "plans/fit.jsonl.gz": "4ddfceee5f9146deafdbad6d0eba868c2f579f4e5a7c24ca85b34c0d34ee2ab7",
+      "public/calibration.jsonl.gz": "efaf4a84ddb15c507696482bcc51fb3bba2566c0535a30a6b6e172646064ba0f",
+      "public/design.json": "2911f242c20b29841fc6f7d0b2d504e6435a859aa42eb8a1adfe663fcd264bed",
+      "public/fit.jsonl.gz": "95c15585e665dc8e62cfc6b26b277a9cdadbdfe702a74a294815cd20660249c0"
+    }
+  },
+  "stage": "seal_selections"
+}

@@ -1,0 +1,173 @@
+{
+  "elapsed_seconds": 0.07367021000027307,
+  "opens": {
+    "read": [
+      "audit/calibration.jsonl.gz",
+      "frozen/score_rule.json",
+      "plans/calibration.jsonl.gz",
+      "public/calibration.jsonl.gz",
+      "public/design.json"
+    ],
+    "write": [
+      "calibration/scores.csv",
+      "frozen/thresholds.csv"
+    ]
+  },
+  "peak_rss_kib": 18240,
+  "result": {
+    "cutoffs": [
+      {
+        "above": 10,
+        "budget": 5,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "random",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 0.9336361737527596,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 5,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "highest",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.1944317270604274,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 5,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "recovery",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.0096126785353594,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 5,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "mix_one",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.0188151418438558,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 5,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "mix_half",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 0.9991658673293047,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 10,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "random",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.0096126785353594,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 10,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "highest",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.1767656917199347,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 10,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "recovery",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 0.9374561583200537,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 10,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "mix_one",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 0.9625340624244523,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      },
+      {
+        "above": 10,
+        "budget": 10,
+        "distinct_scores": 199,
+        "empirical_grid_step": 0.005,
+        "fpr_if_boundary_included": 0.055,
+        "independent_paths": 200,
+        "markets": 200,
+        "max_allowed": 10,
+        "method": "mix_half",
+        "realized_fpr": 0.05,
+        "strict_gt_cutoff": 1.0096126785353594,
+        "target_fpr": 0.05,
+        "tied_at_cutoff": 1
+      }
+    ],
+    "score_rows": 2000
+  },
+  "stage": "calibrate"
+}

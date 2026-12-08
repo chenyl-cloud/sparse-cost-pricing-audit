@@ -1,0 +1,6 @@
+{
+  "audit/holdout.jsonl.gz": "2e71b7ab9d15c249c9f70a96cecb89553aab2bcb1e7e23af7ce7289ffce7060c",
+  "blind/budget_scores.csv": "a8be9f6675a91d77a60d72828bb7ebf052526e82e42c607b7b24751abd30ad96",
+  "blind/price_only.csv": "3d4b36bd04e4d8d518e0999199eddb13904c62da919c2111195261f2ec9ea1f0",
+  "locks/selection.json": "cb7ff5dc87199da2b803e86a8b1b0addaa68bbd9281de45023716dd0d33e69b0"
+}

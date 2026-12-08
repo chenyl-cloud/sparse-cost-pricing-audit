@@ -1,0 +1,28 @@
+{
+  "elapsed_seconds": 0.009776320999662858,
+  "opens": {
+    "read": [
+      "audit/holdout.jsonl.gz",
+      "blind/budget_scores.csv",
+      "blind/price_only.csv",
+      "frozen/ablation_thresholds.csv",
+      "frozen/price_rule.json",
+      "frozen/score_rule.json",
+      "frozen/thresholds.csv",
+      "locks/decisions.json",
+      "locks/selection.json",
+      "plans/holdout.jsonl.gz",
+      "public/design.json",
+      "public/holdout.jsonl.gz"
+    ],
+    "write": [
+      "locks/decisions.json"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "files": 4,
+    "sha256": "6cd59404fe257f56af52831f7d0c04b3b0c74b88b8a0ca11e7ab4471f4f75bba"
+  },
+  "stage": "seal_decisions"
+}

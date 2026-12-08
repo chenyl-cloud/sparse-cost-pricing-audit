@@ -1,0 +1,2330 @@
+[
+  {
+    "event": {
+      "excursion_ticks": 6120.5,
+      "gap_center_ticks": 306.5,
+      "leader": 2,
+      "leader_rebound_ticks": 10398,
+      "onset": 644,
+      "paired_rebound_ticks": 10398,
+      "recovery": 649,
+      "rival_drop_ticks": 9273,
+      "rival_rebound_ticks": 13108,
+      "rival_trough": 646,
+      "strength": 1.0
+    },
+    "market_id": "016c072777d10fd1d74b74ad",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        646,
+        648,
+        1,
+        0.6391563057548728
+      ]
+    ],
+    "overlapping_response": [
+      [
+        645,
+        646,
+        1
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        894,
+        "recovery"
+      ],
+      [
+        54,
+        "recovery"
+      ],
+      [
+        210,
+        "recovery"
+      ],
+      [
+        146,
+        "recovery"
+      ],
+      [
+        580,
+        "recovery"
+      ],
+      [
+        266,
+        "recovery"
+      ],
+      [
+        805,
+        "recovery"
+      ],
+      [
+        235,
+        "recovery"
+      ],
+      [
+        96,
+        "recovery"
+      ],
+      [
+        489,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 502,
+    "path_id": "458231a5c3dce8703037100a",
+    "policy_id": "02bf7aeffc927fe5c2bf91cd",
+    "quotes_ticks": [
+      [
+        72175,
+        72212
+      ],
+      [
+        72061,
+        65634
+      ],
+      [
+        66289,
+        72300
+      ],
+      [
+        62788,
+        75161
+      ],
+      [
+        69116,
+        76078
+      ],
+      [
+        71773,
+        76710
+      ],
+      [
+        75896,
+        76032
+      ],
+      [
+        75978,
+        74965
+      ],
+      [
+        76762,
+        75513
+      ],
+      [
+        76478,
+        75237
+      ],
+      [
+        74836,
+        73142
+      ],
+      [
+        72508,
+        73253
+      ],
+      [
+        73518,
+        71792
+      ],
+      [
+        72826,
+        71296
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        32650,
+        30076
+      ],
+      [
+        32118,
+        30414
+      ],
+      [
+        32466,
+        30873
+      ],
+      [
+        32007,
+        29899
+      ],
+      [
+        30468,
+        28494
+      ],
+      [
+        33485,
+        29172
+      ],
+      [
+        33711,
+        30371
+      ],
+      [
+        33191,
+        30019
+      ],
+      [
+        33655,
+        30633
+      ],
+      [
+        31156,
+        28821
+      ],
+      [
+        31482,
+        30713
+      ],
+      [
+        30212,
+        29670
+      ],
+      [
+        29801,
+        27433
+      ],
+      [
+        29235,
+        27611
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.29556855259941694,
+    "shock": "staggered",
+    "speed": "fast",
+    "window_first_period": 643
+  },
+  {
+    "event": {
+      "excursion_ticks": 4258.5,
+      "gap_center_ticks": -607.5,
+      "leader": 2,
+      "leader_rebound_ticks": 10063,
+      "onset": 48,
+      "paired_rebound_ticks": 10063,
+      "recovery": 57,
+      "rival_drop_ticks": 9690,
+      "rival_rebound_ticks": 16037,
+      "rival_trough": 51,
+      "strength": 1.0
+    },
+    "market_id": "246f993ab218479e6258faf5",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        50,
+        52,
+        1,
+        0.9575351068260198
+      ]
+    ],
+    "overlapping_response": [
+      [
+        50,
+        51,
+        1
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        97,
+        "recovery"
+      ],
+      [
+        57,
+        "recovery"
+      ],
+      [
+        248,
+        "recovery"
+      ],
+      [
+        137,
+        "recovery"
+      ],
+      [
+        768,
+        "recovery"
+      ],
+      [
+        478,
+        "recovery"
+      ],
+      [
+        977,
+        "recovery"
+      ],
+      [
+        644,
+        "recovery"
+      ],
+      [
+        602,
+        "recovery"
+      ],
+      [
+        448,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 351,
+    "path_id": "cbdebf65938ff7fd335f8d9f",
+    "policy_id": "386087d79a42ff50517d78a8",
+    "quotes_ticks": [
+      [
+        65960,
+        67437
+      ],
+      [
+        66876,
+        63225
+      ],
+      [
+        67467,
+        60389
+      ],
+      [
+        60878,
+        57955
+      ],
+      [
+        57186,
+        62034
+      ],
+      [
+        58400,
+        65119
+      ],
+      [
+        63102,
+        67568
+      ],
+      [
+        66476,
+        68814
+      ],
+      [
+        70226,
+        69950
+      ],
+      [
+        72174,
+        71944
+      ],
+      [
+        73223,
+        73288
+      ],
+      [
+        72543,
+        71461
+      ],
+      [
+        71964,
+        70057
+      ],
+      [
+        69635,
+        67882
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        23560,
+        26083
+      ],
+      [
+        24943,
+        26305
+      ],
+      [
+        23012,
+        23790
+      ],
+      [
+        21884,
+        23737
+      ],
+      [
+        23255,
+        25048
+      ],
+      [
+        23891,
+        23239
+      ],
+      [
+        23231,
+        24885
+      ],
+      [
+        24321,
+        22942
+      ],
+      [
+        24612,
+        22024
+      ],
+      [
+        24567,
+        22601
+      ],
+      [
+        24174,
+        23558
+      ],
+      [
+        25491,
+        21759
+      ],
+      [
+        27351,
+        22818
+      ],
+      [
+        25321,
+        22730
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.20078089514976982,
+    "shock": "plateau",
+    "speed": "gradual",
+    "window_first_period": 47
+  },
+  {
+    "event": {
+      "excursion_ticks": 3283.0,
+      "gap_center_ticks": -24.0,
+      "leader": 1,
+      "leader_rebound_ticks": 2225,
+      "onset": 91,
+      "paired_rebound_ticks": 2179,
+      "recovery": 96,
+      "rival_drop_ticks": 1647,
+      "rival_rebound_ticks": 2179,
+      "rival_trough": 92,
+      "strength": 0.5016752969844654
+    },
+    "market_id": "4b489bc5c3ac489abcd35cec",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        92,
+        92,
+        2,
+        0.6165074604594833
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        223,
+        "recovery"
+      ],
+      [
+        953,
+        "recovery"
+      ],
+      [
+        829,
+        "recovery"
+      ],
+      [
+        322,
+        "recovery"
+      ],
+      [
+        717,
+        "recovery"
+      ],
+      [
+        688,
+        "recovery"
+      ],
+      [
+        615,
+        "recovery"
+      ],
+      [
+        886,
+        "recovery"
+      ],
+      [
+        495,
+        "recovery"
+      ],
+      [
+        151,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 382,
+    "path_id": "716a138be8d0c6e1a0350ba7",
+    "policy_id": "eac3618a28399b9bbf71e471",
+    "quotes_ticks": [
+      [
+        69647,
+        70703
+      ],
+      [
+        68190,
+        71497
+      ],
+      [
+        66269,
+        69850
+      ],
+      [
+        66397,
+        71710
+      ],
+      [
+        69026,
+        72192
+      ],
+      [
+        70342,
+        72466
+      ],
+      [
+        70415,
+        72029
+      ],
+      [
+        69163,
+        71108
+      ],
+      [
+        67995,
+        70420
+      ],
+      [
+        68516,
+        69595
+      ],
+      [
+        67929,
+        68670
+      ],
+      [
+        66791,
+        67401
+      ],
+      [
+        67130,
+        66547
+      ],
+      [
+        67912,
+        66414
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        28570,
+        29680
+      ],
+      [
+        30304,
+        30928
+      ],
+      [
+        30506,
+        30012
+      ],
+      [
+        30727,
+        31707
+      ],
+      [
+        29649,
+        31275
+      ],
+      [
+        28787,
+        32885
+      ],
+      [
+        28286,
+        32079
+      ],
+      [
+        22449,
+        26993
+      ],
+      [
+        22937,
+        25713
+      ],
+      [
+        23026,
+        25410
+      ],
+      [
+        23048,
+        24603
+      ],
+      [
+        24552,
+        24284
+      ],
+      [
+        25321,
+        23895
+      ],
+      [
+        26424,
+        24541
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.21468031964494821,
+    "shock": "pulse",
+    "speed": "gradual",
+    "window_first_period": 90
+  },
+  {
+    "event": {
+      "excursion_ticks": 3283.0,
+      "gap_center_ticks": -24.0,
+      "leader": 1,
+      "leader_rebound_ticks": 3634,
+      "onset": 91,
+      "paired_rebound_ticks": 3634,
+      "recovery": 99,
+      "rival_drop_ticks": 3577,
+      "rival_rebound_ticks": 4098,
+      "rival_trough": 95,
+      "strength": 1.0
+    },
+    "market_id": "59a50e3bf84581415c75dfe4",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        92,
+        92,
+        2,
+        0.6165074604594833
+      ]
+    ],
+    "overlapping_response": [
+      [
+        94,
+        95,
+        2
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        178,
+        "recovery"
+      ],
+      [
+        949,
+        "recovery"
+      ],
+      [
+        220,
+        "recovery"
+      ],
+      [
+        613,
+        "recovery"
+      ],
+      [
+        322,
+        "recovery"
+      ],
+      [
+        783,
+        "recovery"
+      ],
+      [
+        886,
+        "recovery"
+      ],
+      [
+        115,
+        "recovery"
+      ],
+      [
+        149,
+        "recovery"
+      ],
+      [
+        347,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 382,
+    "path_id": "716a138be8d0c6e1a0350ba7",
+    "policy_id": "81e7323546f7c1def38d7139",
+    "quotes_ticks": [
+      [
+        69647,
+        70703
+      ],
+      [
+        68190,
+        71497
+      ],
+      [
+        66269,
+        69850
+      ],
+      [
+        66397,
+        71710
+      ],
+      [
+        69026,
+        69460
+      ],
+      [
+        70342,
+        67920
+      ],
+      [
+        71794,
+        70389
+      ],
+      [
+        71458,
+        71398
+      ],
+      [
+        70899,
+        71992
+      ],
+      [
+        71824,
+        72018
+      ],
+      [
+        71505,
+        71658
+      ],
+      [
+        70545,
+        70764
+      ],
+      [
+        69623,
+        68780
+      ],
+      [
+        69567,
+        67896
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        28570,
+        29680
+      ],
+      [
+        30304,
+        30928
+      ],
+      [
+        30506,
+        30012
+      ],
+      [
+        30727,
+        31707
+      ],
+      [
+        29649,
+        31275
+      ],
+      [
+        28787,
+        32885
+      ],
+      [
+        28286,
+        32079
+      ],
+      [
+        22449,
+        26993
+      ],
+      [
+        22937,
+        25713
+      ],
+      [
+        23026,
+        25410
+      ],
+      [
+        23048,
+        24603
+      ],
+      [
+        24552,
+        24284
+      ],
+      [
+        25321,
+        23895
+      ],
+      [
+        26424,
+        24541
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.21468031964494821,
+    "shock": "pulse",
+    "speed": "gradual",
+    "window_first_period": 90
+  },
+  {
+    "event": {
+      "excursion_ticks": 4258.5,
+      "gap_center_ticks": -607.5,
+      "leader": 2,
+      "leader_rebound_ticks": 6665,
+      "onset": 48,
+      "paired_rebound_ticks": 6665,
+      "recovery": 57,
+      "rival_drop_ticks": 6928,
+      "rival_rebound_ticks": 10189,
+      "rival_trough": 52,
+      "strength": 1.0
+    },
+    "market_id": "62817064ec84888bb62af63b",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        50,
+        52,
+        1,
+        0.9575351068260198
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        99,
+        "recovery"
+      ],
+      [
+        252,
+        "recovery"
+      ],
+      [
+        57,
+        "recovery"
+      ],
+      [
+        448,
+        "recovery"
+      ],
+      [
+        137,
+        "recovery"
+      ],
+      [
+        605,
+        "recovery"
+      ],
+      [
+        664,
+        "recovery"
+      ],
+      [
+        858,
+        "recovery"
+      ],
+      [
+        504,
+        "recovery"
+      ],
+      [
+        408,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 351,
+    "path_id": "cbdebf65938ff7fd335f8d9f",
+    "policy_id": "c9c073da62a2b77b0e604dd4",
+    "quotes_ticks": [
+      [
+        65960,
+        67437
+      ],
+      [
+        66876,
+        63225
+      ],
+      [
+        67467,
+        60389
+      ],
+      [
+        63586,
+        57955
+      ],
+      [
+        61632,
+        62034
+      ],
+      [
+        59948,
+        63812
+      ],
+      [
+        62789,
+        65421
+      ],
+      [
+        64967,
+        66128
+      ],
+      [
+        67950,
+        66917
+      ],
+      [
+        69405,
+        68689
+      ],
+      [
+        70137,
+        69890
+      ],
+      [
+        70561,
+        69278
+      ],
+      [
+        70691,
+        68655
+      ],
+      [
+        68817,
+        66981
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        23560,
+        26083
+      ],
+      [
+        24943,
+        26305
+      ],
+      [
+        23012,
+        23790
+      ],
+      [
+        21884,
+        23737
+      ],
+      [
+        23255,
+        25048
+      ],
+      [
+        23891,
+        23239
+      ],
+      [
+        23231,
+        24885
+      ],
+      [
+        24321,
+        22942
+      ],
+      [
+        24612,
+        22024
+      ],
+      [
+        24567,
+        22601
+      ],
+      [
+        24174,
+        23558
+      ],
+      [
+        25491,
+        21759
+      ],
+      [
+        27351,
+        22818
+      ],
+      [
+        25321,
+        22730
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.20078089514976982,
+    "shock": "plateau",
+    "speed": "gradual",
+    "window_first_period": 47
+  },
+  {
+    "event": {
+      "excursion_ticks": 8960.0,
+      "gap_center_ticks": -656.0,
+      "leader": 2,
+      "leader_rebound_ticks": 10906,
+      "onset": 408,
+      "paired_rebound_ticks": 10906,
+      "recovery": 416,
+      "rival_drop_ticks": 15491,
+      "rival_rebound_ticks": 18054,
+      "rival_trough": 410,
+      "strength": 1.0
+    },
+    "market_id": "6d24bca0d2eefcaa557c9180",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        410,
+        411,
+        1,
+        0.7378819098931979
+      ]
+    ],
+    "overlapping_response": [
+      [
+        409,
+        410,
+        1
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        627,
+        "recovery"
+      ],
+      [
+        679,
+        "recovery"
+      ],
+      [
+        330,
+        "recovery"
+      ],
+      [
+        467,
+        "recovery"
+      ],
+      [
+        302,
+        "recovery"
+      ],
+      [
+        782,
+        "recovery"
+      ],
+      [
+        189,
+        "recovery"
+      ],
+      [
+        378,
+        "recovery"
+      ],
+      [
+        934,
+        "recovery"
+      ],
+      [
+        760,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 536,
+    "path_id": "fbd9dc708b20db5b208cc73b",
+    "policy_id": "f9a21fba698d6b526ea7a3de",
+    "quotes_ticks": [
+      [
+        70781,
+        72077
+      ],
+      [
+        70572,
+        62268
+      ],
+      [
+        63151,
+        61729
+      ],
+      [
+        55081,
+        69346
+      ],
+      [
+        64241,
+        71721
+      ],
+      [
+        70952,
+        72824
+      ],
+      [
+        72122,
+        72891
+      ],
+      [
+        72563,
+        72238
+      ],
+      [
+        73436,
+        72738
+      ],
+      [
+        73135,
+        73174
+      ],
+      [
+        71508,
+        71339
+      ],
+      [
+        71524,
+        70708
+      ],
+      [
+        70903,
+        69218
+      ],
+      [
+        69261,
+        69360
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        28489,
+        29292
+      ],
+      [
+        30119,
+        29601
+      ],
+      [
+        29130,
+        30971
+      ],
+      [
+        29387,
+        29908
+      ],
+      [
+        28411,
+        28348
+      ],
+      [
+        27370,
+        28777
+      ],
+      [
+        27900,
+        28519
+      ],
+      [
+        28514,
+        29629
+      ],
+      [
+        28961,
+        30749
+      ],
+      [
+        29203,
+        29785
+      ],
+      [
+        30384,
+        30259
+      ],
+      [
+        30801,
+        29638
+      ],
+      [
+        30865,
+        29201
+      ],
+      [
+        30448,
+        29918
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.2961780117477615,
+    "shock": "pulse",
+    "speed": "fast",
+    "window_first_period": 407
+  },
+  {
+    "event": {
+      "excursion_ticks": 5871.5,
+      "gap_center_ticks": -528.5,
+      "leader": 2,
+      "leader_rebound_ticks": 5985,
+      "onset": 759,
+      "paired_rebound_ticks": 5985,
+      "recovery": 770,
+      "rival_drop_ticks": 8330,
+      "rival_rebound_ticks": 7456,
+      "rival_trough": 761,
+      "strength": 1.0
+    },
+    "market_id": "72ae5fcd60dba31bb9b93189",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        761,
+        761,
+        1,
+        1.5800408026759167
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        696,
+        "recovery"
+      ],
+      [
+        770,
+        "recovery"
+      ],
+      [
+        428,
+        "recovery"
+      ],
+      [
+        731,
+        "recovery"
+      ],
+      [
+        885,
+        "recovery"
+      ],
+      [
+        801,
+        "recovery"
+      ],
+      [
+        591,
+        "recovery"
+      ],
+      [
+        214,
+        "fallback"
+      ],
+      [
+        918,
+        "fallback"
+      ],
+      [
+        279,
+        "fallback"
+      ]
+    ],
+    "paired_candidates": 300,
+    "path_id": "9a74b97eb299407406843a6b",
+    "policy_id": "c1ced9101dbc0a41ef9c264f",
+    "quotes_ticks": [
+      [
+        78167,
+        78344
+      ],
+      [
+        78803,
+        73460
+      ],
+      [
+        77104,
+        69525
+      ],
+      [
+        70473,
+        73114
+      ],
+      [
+        72275,
+        75616
+      ],
+      [
+        75130,
+        77293
+      ],
+      [
+        76452,
+        78208
+      ],
+      [
+        76663,
+        78234
+      ],
+      [
+        77426,
+        78719
+      ],
+      [
+        77057,
+        79254
+      ],
+      [
+        77717,
+        78867
+      ],
+      [
+        78096,
+        79402
+      ],
+      [
+        77929,
+        79445
+      ],
+      [
+        77125,
+        78884
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        39398,
+        41844
+      ],
+      [
+        39056,
+        42861
+      ],
+      [
+        37167,
+        40756
+      ],
+      [
+        37717,
+        39738
+      ],
+      [
+        37879,
+        40981
+      ],
+      [
+        37882,
+        41365
+      ],
+      [
+        36909,
+        41660
+      ],
+      [
+        37110,
+        40799
+      ],
+      [
+        37990,
+        41655
+      ],
+      [
+        37676,
+        41821
+      ],
+      [
+        37641,
+        41652
+      ],
+      [
+        37374,
+        41343
+      ],
+      [
+        36707,
+        40944
+      ],
+      [
+        35767,
+        40950
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.21545970786735444,
+    "shock": "staggered",
+    "speed": "gradual",
+    "window_first_period": 758
+  },
+  {
+    "event": {
+      "excursion_ticks": 5871.5,
+      "gap_center_ticks": -528.5,
+      "leader": 2,
+      "leader_rebound_ticks": 9196,
+      "onset": 759,
+      "paired_rebound_ticks": 9196,
+      "recovery": 767,
+      "rival_drop_ticks": 11480,
+      "rival_rebound_ticks": 12787,
+      "rival_trough": 762,
+      "strength": 1.0
+    },
+    "market_id": "93cb50ba19fa32c521385165",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        761,
+        761,
+        1,
+        1.5800408026759167
+      ]
+    ],
+    "overlapping_response": [
+      [
+        761,
+        762,
+        1
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        250,
+        "recovery"
+      ],
+      [
+        922,
+        "recovery"
+      ],
+      [
+        767,
+        "recovery"
+      ],
+      [
+        944,
+        "recovery"
+      ],
+      [
+        371,
+        "recovery"
+      ],
+      [
+        638,
+        "recovery"
+      ],
+      [
+        696,
+        "recovery"
+      ],
+      [
+        882,
+        "recovery"
+      ],
+      [
+        203,
+        "recovery"
+      ],
+      [
+        587,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 300,
+    "path_id": "9a74b97eb299407406843a6b",
+    "policy_id": "b732530b46f726f675599c80",
+    "quotes_ticks": [
+      [
+        78167,
+        78344
+      ],
+      [
+        78803,
+        73460
+      ],
+      [
+        77104,
+        69525
+      ],
+      [
+        67356,
+        73114
+      ],
+      [
+        67323,
+        75616
+      ],
+      [
+        73721,
+        78799
+      ],
+      [
+        77129,
+        80600
+      ],
+      [
+        78568,
+        81148
+      ],
+      [
+        80053,
+        81940
+      ],
+      [
+        80110,
+        82656
+      ],
+      [
+        81021,
+        82376
+      ],
+      [
+        80040,
+        81467
+      ],
+      [
+        79073,
+        80660
+      ],
+      [
+        77798,
+        79599
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        39398,
+        41844
+      ],
+      [
+        39056,
+        42861
+      ],
+      [
+        37167,
+        40756
+      ],
+      [
+        37717,
+        39738
+      ],
+      [
+        37879,
+        40981
+      ],
+      [
+        37882,
+        41365
+      ],
+      [
+        36909,
+        41660
+      ],
+      [
+        37110,
+        40799
+      ],
+      [
+        37990,
+        41655
+      ],
+      [
+        37676,
+        41821
+      ],
+      [
+        37641,
+        41652
+      ],
+      [
+        37374,
+        41343
+      ],
+      [
+        36707,
+        40944
+      ],
+      [
+        35767,
+        40950
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.21545970786735444,
+    "shock": "staggered",
+    "speed": "gradual",
+    "window_first_period": 758
+  },
+  {
+    "event": {
+      "excursion_ticks": 5582.0,
+      "gap_center_ticks": 844.0,
+      "leader": 2,
+      "leader_rebound_ticks": 6842,
+      "onset": 644,
+      "paired_rebound_ticks": 6809,
+      "recovery": 653,
+      "rival_drop_ticks": 4699,
+      "rival_rebound_ticks": 6809,
+      "rival_trough": 647,
+      "strength": 0.841812970261555
+    },
+    "market_id": "98f2f9728947a2e3384741b5",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        646,
+        648,
+        1,
+        0.6391563057548728
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        54,
+        "recovery"
+      ],
+      [
+        897,
+        "recovery"
+      ],
+      [
+        266,
+        "recovery"
+      ],
+      [
+        351,
+        "recovery"
+      ],
+      [
+        809,
+        "recovery"
+      ],
+      [
+        202,
+        "recovery"
+      ],
+      [
+        983,
+        "recovery"
+      ],
+      [
+        836,
+        "recovery"
+      ],
+      [
+        147,
+        "recovery"
+      ],
+      [
+        619,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 502,
+    "path_id": "458231a5c3dce8703037100a",
+    "policy_id": "2cda0c699bfe0788db8a4aea",
+    "quotes_ticks": [
+      [
+        72174,
+        72212
+      ],
+      [
+        72060,
+        65634
+      ],
+      [
+        72602,
+        72300
+      ],
+      [
+        70224,
+        75161
+      ],
+      [
+        67361,
+        73000
+      ],
+      [
+        68383,
+        73085
+      ],
+      [
+        72215,
+        72309
+      ],
+      [
+        72245,
+        71225
+      ],
+      [
+        73020,
+        71770
+      ],
+      [
+        72735,
+        71493
+      ],
+      [
+        74170,
+        72476
+      ],
+      [
+        72390,
+        73135
+      ],
+      [
+        73497,
+        71771
+      ],
+      [
+        72822,
+        71292
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        32650,
+        30076
+      ],
+      [
+        32118,
+        30414
+      ],
+      [
+        32466,
+        30873
+      ],
+      [
+        32007,
+        29899
+      ],
+      [
+        30468,
+        28494
+      ],
+      [
+        33485,
+        29172
+      ],
+      [
+        33711,
+        30371
+      ],
+      [
+        33191,
+        30019
+      ],
+      [
+        33655,
+        30633
+      ],
+      [
+        31156,
+        28821
+      ],
+      [
+        31482,
+        30713
+      ],
+      [
+        30212,
+        29670
+      ],
+      [
+        29801,
+        27433
+      ],
+      [
+        29235,
+        27611
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.29556855259941694,
+    "shock": "staggered",
+    "speed": "fast",
+    "window_first_period": 643
+  },
+  {
+    "event": {
+      "excursion_ticks": 9754.0,
+      "gap_center_ticks": 454.0,
+      "leader": 1,
+      "leader_rebound_ticks": 12989,
+      "onset": 460,
+      "paired_rebound_ticks": 12989,
+      "recovery": 468,
+      "rival_drop_ticks": 20945,
+      "rival_rebound_ticks": 23487,
+      "rival_trough": 462,
+      "strength": 1.0
+    },
+    "market_id": "a34244f1e6b4bb4ae1eb547b",
+    "mechanism": "punitive",
+    "overlapping_prebooked_promotion": [
+      [
+        462,
+        463,
+        2,
+        1.4146086697645155
+      ]
+    ],
+    "overlapping_response": [
+      [
+        461,
+        462,
+        2
+      ]
+    ],
+    "paid_points_recovery_b10": [
+      [
+        148,
+        "recovery"
+      ],
+      [
+        399,
+        "recovery"
+      ],
+      [
+        110,
+        "recovery"
+      ],
+      [
+        489,
+        "recovery"
+      ],
+      [
+        720,
+        "recovery"
+      ],
+      [
+        561,
+        "recovery"
+      ],
+      [
+        468,
+        "recovery"
+      ],
+      [
+        977,
+        "recovery"
+      ],
+      [
+        344,
+        "recovery"
+      ],
+      [
+        879,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 582,
+    "path_id": "441de7f79d6bfa987c845c80",
+    "policy_id": "fd2b2d49d2cfb5bdcaa832e0",
+    "quotes_ticks": [
+      [
+        66696,
+        66621
+      ],
+      [
+        57589,
+        66889
+      ],
+      [
+        65308,
+        59833
+      ],
+      [
+        64853,
+        45944
+      ],
+      [
+        68627,
+        53042
+      ],
+      [
+        70092,
+        66011
+      ],
+      [
+        70208,
+        69423
+      ],
+      [
+        68996,
+        68460
+      ],
+      [
+        69477,
+        67837
+      ],
+      [
+        70578,
+        69431
+      ],
+      [
+        65485,
+        64986
+      ],
+      [
+        63873,
+        63713
+      ],
+      [
+        64984,
+        64421
+      ],
+      [
+        65441,
+        65536
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        23533,
+        21735
+      ],
+      [
+        24255,
+        21124
+      ],
+      [
+        21325,
+        20632
+      ],
+      [
+        19481,
+        19906
+      ],
+      [
+        22010,
+        19275
+      ],
+      [
+        22886,
+        21760
+      ],
+      [
+        21994,
+        21930
+      ],
+      [
+        22594,
+        21447
+      ],
+      [
+        22284,
+        20158
+      ],
+      [
+        22660,
+        20864
+      ],
+      [
+        23049,
+        21498
+      ],
+      [
+        21385,
+        22332
+      ],
+      [
+        24039,
+        22314
+      ],
+      [
+        22743,
+        22340
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.29732379235439604,
+    "shock": "plateau",
+    "speed": "fast",
+    "window_first_period": 459
+  },
+  {
+    "event": {
+      "excursion_ticks": 8960.0,
+      "gap_center_ticks": -656.0,
+      "leader": 2,
+      "leader_rebound_ticks": 8644,
+      "onset": 408,
+      "paired_rebound_ticks": 8644,
+      "recovery": 417,
+      "rival_drop_ticks": 8658,
+      "rival_rebound_ticks": 9167,
+      "rival_trough": 411,
+      "strength": 0.9647321428571428
+    },
+    "market_id": "d92a2218736b7a0d840ad9b2",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        410,
+        411,
+        1,
+        0.7378819098931979
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        760,
+        "recovery"
+      ],
+      [
+        631,
+        "recovery"
+      ],
+      [
+        307,
+        "recovery"
+      ],
+      [
+        679,
+        "recovery"
+      ],
+      [
+        330,
+        "recovery"
+      ],
+      [
+        467,
+        "recovery"
+      ],
+      [
+        58,
+        "recovery"
+      ],
+      [
+        782,
+        "recovery"
+      ],
+      [
+        216,
+        "recovery"
+      ],
+      [
+        718,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 536,
+    "path_id": "fbd9dc708b20db5b208cc73b",
+    "policy_id": "e7fca929a38ea3745e74bf43",
+    "quotes_ticks": [
+      [
+        70781,
+        72077
+      ],
+      [
+        70572,
+        62268
+      ],
+      [
+        69801,
+        61729
+      ],
+      [
+        62514,
+        69346
+      ],
+      [
+        61914,
+        68518
+      ],
+      [
+        67476,
+        69245
+      ],
+      [
+        68510,
+        69267
+      ],
+      [
+        68935,
+        68609
+      ],
+      [
+        69807,
+        69108
+      ],
+      [
+        69505,
+        69544
+      ],
+      [
+        71081,
+        70912
+      ],
+      [
+        71474,
+        70658
+      ],
+      [
+        70897,
+        69212
+      ],
+      [
+        69261,
+        69359
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        28489,
+        29292
+      ],
+      [
+        30119,
+        29601
+      ],
+      [
+        29130,
+        30971
+      ],
+      [
+        29387,
+        29908
+      ],
+      [
+        28411,
+        28348
+      ],
+      [
+        27370,
+        28777
+      ],
+      [
+        27900,
+        28519
+      ],
+      [
+        28514,
+        29629
+      ],
+      [
+        28961,
+        30749
+      ],
+      [
+        29203,
+        29785
+      ],
+      [
+        30384,
+        30259
+      ],
+      [
+        30801,
+        29638
+      ],
+      [
+        30865,
+        29201
+      ],
+      [
+        30448,
+        29918
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.2961780117477615,
+    "shock": "pulse",
+    "speed": "fast",
+    "window_first_period": 407
+  },
+  {
+    "event": {
+      "excursion_ticks": 9574.5,
+      "gap_center_ticks": 274.5,
+      "leader": 1,
+      "leader_rebound_ticks": 9220,
+      "onset": 460,
+      "paired_rebound_ticks": 9220,
+      "recovery": 468,
+      "rival_drop_ticks": 15622,
+      "rival_rebound_ticks": 14396,
+      "rival_trough": 463,
+      "strength": 0.9629745678625515
+    },
+    "market_id": "fef0e8d0111ade28e612e739",
+    "mechanism": "high_nonreactive",
+    "overlapping_prebooked_promotion": [
+      [
+        462,
+        463,
+        2,
+        1.4146086697645155
+      ]
+    ],
+    "overlapping_response": [],
+    "paid_points_recovery_b10": [
+      [
+        394,
+        "recovery"
+      ],
+      [
+        468,
+        "recovery"
+      ],
+      [
+        839,
+        "recovery"
+      ],
+      [
+        244,
+        "recovery"
+      ],
+      [
+        788,
+        "recovery"
+      ],
+      [
+        64,
+        "recovery"
+      ],
+      [
+        917,
+        "recovery"
+      ],
+      [
+        564,
+        "recovery"
+      ],
+      [
+        676,
+        "recovery"
+      ],
+      [
+        616,
+        "recovery"
+      ]
+    ],
+    "paired_candidates": 582,
+    "path_id": "441de7f79d6bfa987c845c80",
+    "policy_id": "d0793fe0771919f4288cf652",
+    "quotes_ticks": [
+      [
+        66696,
+        66621
+      ],
+      [
+        57589,
+        66889
+      ],
+      [
+        65308,
+        66176
+      ],
+      [
+        64853,
+        53412
+      ],
+      [
+        65528,
+        51267
+      ],
+      [
+        66442,
+        62596
+      ],
+      [
+        66461,
+        65718
+      ],
+      [
+        65231,
+        64702
+      ],
+      [
+        65709,
+        64070
+      ],
+      [
+        66809,
+        65663
+      ],
+      [
+        64816,
+        64317
+      ],
+      [
+        63754,
+        63595
+      ],
+      [
+        64963,
+        64401
+      ],
+      [
+        65437,
+        65532
+      ]
+    ],
+    "scorer_only_cost_ticks": [
+      [
+        23533,
+        21735
+      ],
+      [
+        24255,
+        21124
+      ],
+      [
+        21325,
+        20632
+      ],
+      [
+        19481,
+        19906
+      ],
+      [
+        22010,
+        19275
+      ],
+      [
+        22886,
+        21760
+      ],
+      [
+        21994,
+        21930
+      ],
+      [
+        22594,
+        21447
+      ],
+      [
+        22284,
+        20158
+      ],
+      [
+        22660,
+        20864
+      ],
+      [
+        23049,
+        21498
+      ],
+      [
+        21385,
+        22332
+      ],
+      [
+        24039,
+        22314
+      ],
+      [
+        22743,
+        22340
+      ]
+    ],
+    "shape_rmse_in_price_units": 0.29732379235439604,
+    "shock": "plateau",
+    "speed": "fast",
+    "window_first_period": 459
+  }
+]

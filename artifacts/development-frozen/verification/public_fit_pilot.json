@@ -1,0 +1,48 @@
+{
+  "auc": {
+    "all/all": 0.9448784722222222,
+    "all/high_nonreactive": 0.9448784722222222,
+    "all/pass_through": 0.9448784722222222,
+    "fast/all": 0.9357638888888888,
+    "fast/high_nonreactive": 0.9357638888888888,
+    "fast/pass_through": 0.9357638888888888,
+    "gradual/all": 0.96875,
+    "gradual/high_nonreactive": 0.96875,
+    "gradual/pass_through": 0.96875
+  },
+  "calibration_generated": false,
+  "fit_only": true,
+  "gap_multiple": 2.719227173574322,
+  "groups": {
+    "high_nonreactive/fast": {
+      "mean_events": 17.791666666666668,
+      "mean_signal": 0.4241905796915858,
+      "zero": 0
+    },
+    "high_nonreactive/gradual": {
+      "mean_events": 12.166666666666666,
+      "mean_signal": 0.2973016346015144,
+      "zero": 0
+    },
+    "pass_through/fast": {
+      "mean_events": 17.791666666666668,
+      "mean_signal": 0.4241954525307557,
+      "zero": 0
+    },
+    "pass_through/gradual": {
+      "mean_events": 12.166666666666666,
+      "mean_signal": 0.29730437032691376,
+      "zero": 0
+    },
+    "punitive/fast": {
+      "mean_events": 24.25,
+      "mean_signal": 0.6815041016241093,
+      "zero": 0
+    },
+    "punitive/gradual": {
+      "mean_events": 20.583333333333332,
+      "mean_signal": 0.646890789645271,
+      "zero": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "elapsed_seconds": 7.7373952670004655,
+  "opens": {
+    "read": [
+      "checks/counterfactual.json",
+      "config.json",
+      "design/development_ids.json",
+      "development.json"
+    ],
+    "write": [
+      "private/costs.jsonl.gz",
+      "private/labels.jsonl.gz",
+      "public/holdout.jsonl.gz"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "counts": {
+      "plateau/fast/high_nonreactive": 100,
+      "plateau/fast/pass_through": 100,
+      "plateau/fast/punitive": 100,
+      "plateau/gradual/high_nonreactive": 100,
+      "plateau/gradual/pass_through": 100,
+      "plateau/gradual/punitive": 100,
+      "pulse/fast/high_nonreactive": 100,
+      "pulse/fast/pass_through": 100,
+      "pulse/fast/punitive": 100,
+      "pulse/gradual/high_nonreactive": 100,
+      "pulse/gradual/pass_through": 100,
+      "pulse/gradual/punitive": 100,
+      "staggered/fast/high_nonreactive": 100,
+      "staggered/fast/pass_through": 100,
+      "staggered/fast/punitive": 100,
+      "staggered/gradual/high_nonreactive": 100,
+      "staggered/gradual/pass_through": 100,
+      "staggered/gradual/punitive": 100
+    },
+    "id_counts": {
+      "market_id": 1800,
+      "path_id": 600,
+      "policy_id": 1800
+    },
+    "lag": 4,
+    "overlap_with_001_002": {
+      "market_id": 0,
+      "path_id": 0,
+      "policy_id": 0
+    },
+    "policy_kernel": "frozen development configuration"
+  },
+  "stage": "generate"
+}

@@ -1,0 +1,10 @@
+{
+  "blind/price_only.csv": "3d4b36bd04e4d8d518e0999199eddb13904c62da919c2111195261f2ec9ea1f0",
+  "frozen/ablation_thresholds.csv": "0ad251ef6dd94699b9989a9a56368e1fdc7db56a756b4818a13c39013d42c7a4",
+  "frozen/price_rule.json": "520cc3e1865a67c3149374033038a4521cc300d7901098931cc499f35fc423c2",
+  "frozen/score_rule.json": "7defd0c770842436dcf9e21455401172de0587edd829a71f3d047bc3363e92f9",
+  "frozen/thresholds.csv": "2c6ab10ef6653ceaaac1cc6e61b2b3fcf0c8324d30435ec65d3f5d9109b2fbcb",
+  "plans/holdout.jsonl.gz": "e0ab4d3edb31e913670ed10a1e976ab3acbc7a5348e382167c0906bf038b0d45",
+  "public/design.json": "2911f242c20b29841fc6f7d0b2d504e6435a859aa42eb8a1adfe663fcd264bed",
+  "public/holdout.jsonl.gz": "3b708f3c0e45be83af25d2ab3630a041e15444467dedc78075548d286ef79828"
+}

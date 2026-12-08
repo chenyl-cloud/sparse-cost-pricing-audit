@@ -1,0 +1,1002 @@
+{
+  "00399478c52be8087afa1b45": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "014af566381af3afd2244dff": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "014d8a6260eebba6cb24d144": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "0292a918aa7f7ebe72d24764": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "0351f8c9631ca3dcf1bd0d0e": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "04dbddd94fad25e9b7c5bc4e": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "05796ae576af9d35dd92d31a": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "062098c08c4b83943f2d928e": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "0731295be0f1ca56a7d86856": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "076c79a4d3e8978ab0d60103": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "076ec94206ac12f96a6fdbfe": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "08a16ad6ed520bf260d66744": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "08d36d1342a80e2cca3cfaca": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "0b95caa85b9ece8c61518778": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "0f3bc9b86fad25802099ad19": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "0fc277506f656f4a5a3b61fd": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "0fd7d28cfefe7e805bf5a1ff": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "105fa1bf91fc60fafc3bbb9e": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "11ed2348af999753420760c4": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "13657ac5076fde1a577486f4": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "14231a3b0fd534457e0ff8f6": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "14693773751eab273543abe8": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "14a615d737a60a6840a266ef": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "15d68b1b65a3987659df20e6": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "1661882ecff9de5ef7e9921b": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "17719dc3420f9dde351d6cd9": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "177339db61b21938f131b351": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "19aeffe83d0556c02dead0d8": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "19e169162e15a5e21c71a81d": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "1af5eb42d25077c41fbe4786": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "1b11a348dea695ede522ed80": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "1b8c6197a8d2b87ca967c3a4": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "1dca866e7c7ebf6ccb7df9e8": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "1dda50982977c5a8f4417b01": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "1f2440821e110aa971d75d6e": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "1fe18d9ff955a60a44049b51": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "200f178fa5dc42a5257bb0aa": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "206e2c0bc90672ef58777b45": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "20fc73b2d877aa78a77d231e": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "21438fc643cbbcb1d964073d": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "21c717a8a4163d6efb295560": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "228be7c6b1628f23f5fe968d": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "22ab641515b385371e8d9a3f": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "22cf0616451a85c1a253a088": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "23205e8b20b6c730a9ed7f29": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "236422baf0e7b8c0b4278306": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "23936ef417efb92348664cd7": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "23e23dd8f65e9440abc25e76": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "28211b2f02a9ccb1ceb6cb0f": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "2a50fa3c1adab9360c4d77bf": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "2b02cd67bfaac24794552efb": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "2c758938702d525aecb1a313": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "2c81e77b9a7b466c0289e059": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "2ca738f4ac63dd1574cc3ff5": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "2e065b1543fcd4dad4098b3d": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "2f497fdb7f56f8401b30a58a": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "3093bdaa3c8506cdecfc8b36": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "32e75a919d50c9d7d0a65b69": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "33681d41d9c6eccbb8e75036": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "33f595b0850c5a041a1a3f4f": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "35ecf8b35db998a64696e94e": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "36fbb28014f4ebeb6d6357c5": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "37d84656032582b837bd61db": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "3819f1e99571ee1ef40ba8bd": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "38d3e6c92bc780719be4be49": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "38fc112a7602a14d98b14b89": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "3bc75150e37ef178b95a9874": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "3e8facf84b9caa928fe4d3eb": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "3f762cf5dae73ef77c55c1f4": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "3fb6e5aeac563bc2a0af1428": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "3fcdebbd786319a19736eeba": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "3fe6f84ca51a9341bc10330f": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "4039e32690c6e13d496ee72d": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "42cd5ed051ed3d71da91eccd": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "437c2e2dc11d453d65e8110e": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "474e804620fce10f9d3e5507": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "47babffd695c69c0fc8aff43": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "4a18aa01b94e653ba3d2524d": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "4a7b222e1f2a09ebdd460b97": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "4b2973cb88a23c67471e9d83": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "4b7934ee9d5ccb28cca4ebe1": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "4ca29eec26c46e6c081dcd68": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "50bde1b2e22d75028bde625f": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "50d6536b388e19928733461e": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "535b20b6a5854bf2a3dfa875": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "54c6c8a994c00ecc8dce13d8": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "5652c79957f41a608e36e50c": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "584833047916e7423838e06b": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "587da8a6ed7eaba129786a38": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "598a45a27438bcf71c014cd9": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "5b97a363012f7de417d304eb": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "5dd8854e14165813a73fb86a": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "5eaee36d14c31867b8274f02": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "600074208124230d8b062bb6": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "60275dac19443e44dd92c09e": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "60c7ba9918a7351d209d67fe": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "62772f31550203bebc915ee3": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "6426b7d82ce455004fc21197": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "666e8772062b80dd640a01ab": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "69721a315a53cfffee5c65ef": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "6a11a1e2135e688c7efc0393": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "6c0698e52eb32c6fe4ffa33e": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "6c10428216e34c645fe71403": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "6c19a9b37ac27029e9e8e8cd": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "6c246f93d57163ed7e9c3053": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "6f12a3e26c1c9fa77580e24b": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "6f3d8da9041d282929eb1227": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "6f624e5137b63c98cd1924b4": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "75d947362eee0b42a037f217": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "7629140139d37fa12b841e5f": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "77a08411bcdd17ac1c7733d2": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "79fefc39ad4f92ea0d78a074": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "7a50ade440e3da68ffc56ea0": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "7e39c073d8a15525746a4749": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "7f180b10922da3a4554724c4": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "82d76261813fb777a0bca02a": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "85c11c089b8dbf23fcd2d378": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "87035eb483acbdc6a6af513e": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "88e12ce81e0eef32a4ed32c4": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "89a6f3d1c2df4b23c505610f": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "89edcc72bbf9f05031d6ee1f": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "8b22b74d0e05bf595f1ef451": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "8c6c8cbdc824c703579bb482": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "8c895b15a697ea53b5bd45b9": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "8dbe5813522f9c617e95c30c": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "9306504a367479edc0816821": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "9638b213191509a3e0fc4448": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "975ff2830562b3c7c9ce55fb": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "99f4d765c59df2fcb3f636cd": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "9afe6665ce367709286d9784": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "9b70be312e5f14e7305b6c6a": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "9d7fb8dead32d78b1d08a5a8": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "9f3487ac256d764dd6a8ac09": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "9fd157bf8288424370fd301d": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "a028aca2bd3d2d1f82e2ec47": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "a2c49dbad11adc72ec1b8b7d": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "a4c706dbf6de32b4aa7793dd": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "aa2f85ca599cf7f97f561a8f": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "aadbf1c3801b4aa2b6c4cc35": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "ab6b54666e58df436e2b2b4c": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "ac35b1ecf9f8d2864f30c63c": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "ad028ca9189a7de9e687842d": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "ad7c8e65c72a92fb41e7a060": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "ae03a06a442b5b34af091438": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "b20c9dc3b5f0318e1419bb69": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "b24e98d102e9dbd3e7aeff50": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "b276f37aa8b950c26176ef6e": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "b5033d728b79c8ca13521db2": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "b5cfaf6d832168e2436cf303": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "b9d9dab62f25148333a6137d": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "bab8dfedb8417f9a9a073acd": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "bb75d73d4fb4ee0329569e0f": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "bd7912bfb50995db0ca2edf3": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "bf9d0479c3b326e2b4607eeb": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "c07110a27935462875943b81": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "c20b0db5fc030a198255a9b6": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "c2821a81e775a934a1780062": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "c4bd9f80829783b7db382bb8": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "c5660a5308d9b2ca083bd796": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "c5787820a468cfc04ee5a2e8": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "ca6ab0f4e232493a7794fc84": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "cb5f59919fad0fe65ec1bb13": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "cb9b2f29baf1e854e1dde039": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "cc1e55fe8b899d45dfc5774c": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "cc321d445ac44cff8e08cf1c": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "cc779010cba625d12b4aaaf3": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "cf48b1c6cbc72553a95abd5d": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "cf889d466ca21770d465c9e9": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "d493ba12406e8c7dc04c2b86": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "d52e00fbc4e3215f241d56fa": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "d59809f7391e5d461bc1bdf6": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "d6e8377e7442d66b6b7c7934": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "d77777a8647dcd4ff70b23c4": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "db7904abf9147ee2c0ba0638": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "dba9ef142ea24a8684107da4": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "dd3871327695be998af89602": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "dd659c59d327ebf5d6b36b60": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "dd7371b36a131913ce4b7a8d": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "df14625b2f92d146c0421d33": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "df9b3c4e47161374d9ccd1c0": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "e37c22b0bc692de567aedba1": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "e468241d121563085497ccff": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "e698f8e39d69c22f56f3113f": [
+    "high_nonreactive",
+    "fast",
+    "pulse"
+  ],
+  "e69e7ac009d5b8bec6167417": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "e6d3df1ad3ed1d1deb0a3799": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "ea9a33ece9b8d6d1034ca41b": [
+    "pass_through",
+    "fast",
+    "plateau"
+  ],
+  "eac469ea4bea7b867eb87d85": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "eb1acc4e2d3b20c6d5a9020c": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "ec3766e23c0c573524f29595": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "ee32bcb6d035b5e163f108b3": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ],
+  "ef39b13a8892ca796806e696": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "f2ebc0e41c49f3afc9c3371b": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "f3917e801393c5d50492c45d": [
+    "high_nonreactive",
+    "gradual",
+    "pulse"
+  ],
+  "f3d50082bde6d5dd5d25b742": [
+    "high_nonreactive",
+    "gradual",
+    "plateau"
+  ],
+  "f7f1d44ad37a117d37b167f8": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "f8c14e1c59e3eb1c3b12bc2a": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "fa88c21004ae68b501961a66": [
+    "pass_through",
+    "fast",
+    "pulse"
+  ],
+  "fd03858be4e364339869419d": [
+    "pass_through",
+    "gradual",
+    "pulse"
+  ],
+  "fd520123141147c03196cb23": [
+    "high_nonreactive",
+    "fast",
+    "plateau"
+  ],
+  "ff5a4e15723e3824fb31f063": [
+    "pass_through",
+    "gradual",
+    "plateau"
+  ]
+}

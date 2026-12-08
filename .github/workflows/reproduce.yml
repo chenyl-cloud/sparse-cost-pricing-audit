@@ -1,0 +1,28 @@
+name: Reproduce the study
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out the research archive
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Record the numerical environment
+        run: /usr/bin/python3 -c 'import platform, sys, zlib; print(platform.machine(), sys.version, zlib.ZLIB_RUNTIME_VERSION)'
+      - name: Verify the archive manifest
+        run: /usr/bin/python3 -B scripts/verify_artifacts.py
+      - name: Rebuild and independently check the published results
+        run: /usr/bin/python3 -B scripts/reproduce.py --output "${{ runner.temp }}/pricing-audit-replay"
+      - name: Confirm a clean checkout
+        run: test -z "$(git status --porcelain)"

@@ -1,0 +1,19 @@
+{
+  "elapsed_seconds": 0.08953428399945551,
+  "opens": {
+    "read": [
+      "frozen/ablation_thresholds.csv",
+      "frozen/score_rule.json",
+      "plans/holdout.jsonl.gz"
+    ],
+    "write": [
+      "blind/price_only.csv"
+    ]
+  },
+  "peak_rss_kib": 20220,
+  "result": {
+    "markets": 1800,
+    "revealed_periods": 0
+  },
+  "stage": "price_only"
+}

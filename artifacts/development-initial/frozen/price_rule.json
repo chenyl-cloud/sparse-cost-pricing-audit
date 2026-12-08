@@ -1,0 +1,36 @@
+{
+  "budgets": [
+    5,
+    10
+  ],
+  "dates": "1-based; onset and targeted recovery each have full 20/5 windows",
+  "eligible_fit_windows": 93600,
+  "event_fields": [
+    "onset",
+    "recovery",
+    "seller",
+    "past_median_gap_ticks",
+    "absolute_excursion_ticks",
+    "rebound_ticks"
+  ],
+  "event_order": "descending rebound, earlier recovery, earlier onset",
+  "fit_negative_markets": 96,
+  "fit_negative_quantile": 0.975,
+  "gap_threshold_comparison": "strictly greater",
+  "gap_threshold_ticks": 8137.0,
+  "lookahead": 5,
+  "lookback": 20,
+  "methods": [
+    "random",
+    "highest",
+    "recovery",
+    "mix_one",
+    "mix_half"
+  ],
+  "minimum_onset_spacing": 6,
+  "mix_half": "ceil(B/2) reserved for random",
+  "rank": 91260,
+  "rank_definition": "nearest rank",
+  "return_fraction": 0.5,
+  "seed": 21407
+}

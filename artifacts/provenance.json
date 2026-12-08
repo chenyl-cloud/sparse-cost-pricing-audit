@@ -1,0 +1,27 @@
+{
+  "archive_sha256_meaning": "Source fingerprints identify original experiment archives. SHA256SUMS at the repository root verifies the files in this edition.",
+  "dataset_origin": "Original synthetic simulator. Costs and labels are complete simulated ground truth.",
+  "design_locks": {
+    "before_calibration_sha256": "e3b153a25eef171d1c7fe80dccf16b93f45f36d16d41ec6c441205f3e498472e",
+    "before_holdout_sha256": "a846f1e344c8d7a7a3c9f886ff55945ba1468e7503e00a4437eb7237dd3536cc",
+    "holdout_existed_at_design_lock": false
+  },
+  "experiment_archives": {
+    "development-frozen": {
+      "archive_manifest_sha256": "2f13e632870986c40373dacf09fb7c5e47b2d04e52e1de9d6fb6af8f5d84b8a5",
+      "run_manifest_sha256": "22a6475c1333068a5afd217e9782b079eacf9e09cdfe8437bfb2ea2f2702afd5",
+      "source_snapshot_sha256": "84fc5a7575a1800e986d73b9e9211bcb28d8b53269adf43dba930a31243313d8"
+    },
+    "development-initial": {
+      "archive_manifest_sha256": "9074d7d95fc2c3ccf019e9cf9568c9dea9871de3ab934948029d39dc66502fb9",
+      "run_manifest_sha256": "47a99738ed58862a45295e24dae2381ab1da6347fb46edf95221cb27c61148d6",
+      "source_snapshot_sha256": "e28884b762cc33d700711324c57d19c24ae7d13447f2c24fc0af1b6dabb8188c"
+    },
+    "holdout": {
+      "archive_manifest_sha256": "efc685b726e09af2d30d3b094460f5fdc0cb33d4680307db05b7565cbeca5a03",
+      "run_manifest_sha256": "6e391464de297cf7dcf383a30ad5bd09918215580823fbf2cbafc0bf809fb353",
+      "source_snapshot_sha256": "e35001f61e464cb71bc0e8bafe666088abc20e2d0099f21b10a50dbfd5a02b0f"
+    }
+  },
+  "unmodified_artifact_files": 66
+}
